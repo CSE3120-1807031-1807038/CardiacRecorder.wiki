@@ -9,4 +9,4 @@
 * Complete app and database development
 * Contribute to UI testing
 * Contribute to Unit testing
-* * Creating project demonstration video
+* Creating project demonstration video
